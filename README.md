@@ -1,16 +1,46 @@
-## Hi there 👋
+# Mads Langstad
 
-<!--
-**MadsLangstad/MadsLangstad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer · Systems Engineering · Independent Projects**
 
-Here are some ideas to get you started:
+I'm a software developer based in Norway, focused on building secure, reliable and maintainable software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include backend development, systems programming, distributed systems, embedded computing and infrastructure.
+
+## Technical Stack
+
+| Category | Technologies |
+|---|---|
+| Languages | Go, C, TypeScript, JavaScript |
+| Scripting | Bash, Lua |
+| Frontend | React, HTML, CSS |
+| Databases | PostgreSQL, SQLite, SQL |
+| Infrastructure | Linux, Docker, Caddy, GitHub Actions |
+| Embedded | Raspberry Pi, ESP32 |
+| Development | Neovim, Git, macOS, Linux |
+
+## Current Focus
+
+- Backend architecture and systems programming
+- Secure and resilient infrastructure
+- Embedded and edge computing
+- Offline-first applications
+- Automation and developer tooling
+- Independent software products
+
+## Engineering Principles
+
+- Security by design
+- Simplicity over unnecessary complexity
+- Performance and reliability
+- Privacy and data ownership
+- Maintainable and well-tested code
+- Continuous learning
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/mads-langstad/)
+- [GitHub](https://github.com/MadsLangstad)
+
+---
+
+*Build with purpose. Keep it simple. Make it reliable.*
