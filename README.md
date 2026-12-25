@@ -39,7 +39,6 @@ My interests include backend development, systems programming, distributed syste
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/mads-langstad/)
-- [GitHub](https://github.com/MadsLangstad)
 
 ---
 
